@@ -1,0 +1,24 @@
+{
+  "name": "Wortbild 2 - ドイツ語＆スラング",
+  "short_name": "Wortbild",
+  "description": "A1〜B2スターター版：単語・スラング・ラップ・動画・文法",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#6857df",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
